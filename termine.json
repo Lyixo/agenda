@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-30T10:22:02.272Z",
+ "updated": "2026-11-30T15:48:38.453Z",
  "by": "el delegado",
  "program": "Máster en Dirección y Organización de Proyectos · Octubre 26",
  "message": "",
@@ -39,14 +39,6 @@
   },
   {
    "kind": "opt",
-   "course": "Centro de Escritura Nebrija",
-   "courseId": "_73314_1",
-   "title": "Rincón de lectura 11/12/26",
-   "start": "2026-12-11T15:00:00.000Z",
-   "end": "2026-12-12T18:00:00.000Z"
-  },
-  {
-   "kind": "opt",
    "course": "Certificación SCRUM 1",
    "courseId": "_113843_1",
    "title": "SCRUM1. Sesion 6",
@@ -54,36 +46,116 @@
    "end": "2026-12-15T20:00:00.000Z"
   },
   {
-   "kind": "opt",
-   "course": "Centro de Escritura Nebrija",
-   "courseId": "_73314_1",
-   "title": "Taller de redacción del TFG/TFM del 25 de febrero",
-   "start": "2027-02-25T14:30:00.000Z",
-   "end": "2027-02-25T17:00:00.000Z"
+   "kind": "due",
+   "course": "Planificación I",
+   "courseId": "_101055_1",
+   "title": "4 Actividad Evaluable",
+   "start": "2027-01-17T22:59:00.000Z",
+   "task": "https://campusvirtual.nebrija.es/ultra/redirect?redirectType=nautilus&courseId=_101055_1&contentId=_4387496_1"
   },
   {
-   "kind": "opt",
-   "course": "Centro de Escritura Nebrija",
-   "courseId": "_73314_1",
-   "title": "Taller de defensa del TFG/TFM del 26 de febrero",
-   "start": "2027-02-26T14:30:00.000Z",
-   "end": "2027-02-26T17:00:00.000Z"
+   "kind": "due",
+   "course": "Planificación I",
+   "courseId": "_101055_1",
+   "title": "2 Actividad Evaluable",
+   "start": "2027-01-17T22:59:00.000Z",
+   "task": "https://campusvirtual.nebrija.es/ultra/redirect?redirectType=nautilus&courseId=_101055_1&contentId=_4387494_1"
   },
   {
-   "kind": "opt",
-   "course": "Centro de Escritura Nebrija",
-   "courseId": "_73314_1",
-   "title": "Taller de APA del 4 de marzo",
-   "start": "2027-03-04T14:30:00.000Z",
-   "end": "2027-03-04T17:00:00.000Z"
+   "kind": "due",
+   "course": "Planificación I",
+   "courseId": "_101055_1",
+   "title": "1 Actividad Test",
+   "start": "2027-01-17T22:59:00.000Z",
+   "task": "https://campusvirtual.nebrija.es/ultra/redirect?redirectType=nautilus&courseId=_101055_1&contentId=_4387493_1"
   },
   {
-   "kind": "opt",
-   "course": "Centro de Escritura Nebrija",
-   "courseId": "_73314_1",
-   "title": "Taller de escritura académica del 5 de marzo",
-   "start": "2027-03-05T14:30:00.000Z",
-   "end": "2027-03-05T17:00:00.000Z"
+   "kind": "due",
+   "course": "Planificación I",
+   "courseId": "_101055_1",
+   "title": "3 Actividad Evaluable",
+   "start": "2027-01-17T22:59:00.000Z",
+   "task": "https://campusvirtual.nebrija.es/ultra/redirect?redirectType=nautilus&courseId=_101055_1&contentId=_4387495_1"
+  },
+  {
+   "kind": "due",
+   "course": "Planificación I",
+   "courseId": "_101055_1",
+   "title": "Test UD 1",
+   "start": "2027-01-17T22:59:00.000Z",
+   "task": "https://campusvirtual.nebrija.es/ultra/redirect?redirectType=nautilus&courseId=_101055_1&contentId=_4387485_1"
+  },
+  {
+   "kind": "due",
+   "course": "Planificación I",
+   "courseId": "_101055_1",
+   "title": "Test UD 2",
+   "start": "2027-01-17T22:59:00.000Z",
+   "task": "https://campusvirtual.nebrija.es/ultra/redirect?redirectType=nautilus&courseId=_101055_1&contentId=_4387486_1"
+  },
+  {
+   "kind": "due",
+   "course": "Planificación I",
+   "courseId": "_101055_1",
+   "title": "Test UD 3",
+   "start": "2027-01-17T22:59:00.000Z",
+   "task": "https://campusvirtual.nebrija.es/ultra/redirect?redirectType=nautilus&courseId=_101055_1&contentId=_4387487_1"
+  },
+  {
+   "kind": "due",
+   "course": "Planificación I",
+   "courseId": "_101055_1",
+   "title": "Test UD 4",
+   "start": "2027-01-17T22:59:00.000Z",
+   "task": "https://campusvirtual.nebrija.es/ultra/redirect?redirectType=nautilus&courseId=_101055_1&contentId=_4387488_1"
+  },
+  {
+   "kind": "due",
+   "course": "Planificación I",
+   "courseId": "_101055_1",
+   "title": "Test UD 5",
+   "start": "2027-01-17T22:59:00.000Z",
+   "task": "https://campusvirtual.nebrija.es/ultra/redirect?redirectType=nautilus&courseId=_101055_1&contentId=_4387489_1"
+  },
+  {
+   "kind": "due",
+   "course": "Planificación I",
+   "courseId": "_101055_1",
+   "title": "Test UD 6",
+   "start": "2027-01-17T22:59:00.000Z",
+   "task": "https://campusvirtual.nebrija.es/ultra/redirect?redirectType=nautilus&courseId=_101055_1&contentId=_4387490_1"
+  },
+  {
+   "kind": "due",
+   "course": "Planificación I",
+   "courseId": "_101055_1",
+   "title": "Test UD 7",
+   "start": "2027-01-17T22:59:00.000Z",
+   "task": "https://campusvirtual.nebrija.es/ultra/redirect?redirectType=nautilus&courseId=_101055_1&contentId=_4387491_1"
+  },
+  {
+   "kind": "due",
+   "course": "Planificación I",
+   "courseId": "_101055_1",
+   "title": "Test UD 8",
+   "start": "2027-01-17T22:59:00.000Z",
+   "task": "https://campusvirtual.nebrija.es/ultra/redirect?redirectType=nautilus&courseId=_101055_1&contentId=_4387492_1"
+  },
+  {
+   "kind": "due",
+   "course": "Planificación I",
+   "courseId": "_101055_1",
+   "title": "Foro 2: ¿Tiene importancia el cronograma o diagrama de Gantt en la ejecución de un proyecto?",
+   "start": "2027-01-17T22:59:04.150Z",
+   "task": "https://campusvirtual.nebrija.es/ultra/redirect?redirectType=nautilus&courseId=_101055_1&contentId=_4387480_1"
+  },
+  {
+   "kind": "due",
+   "course": "Planificación I",
+   "courseId": "_101055_1",
+   "title": "Foro 1: ¿Se planifica adecuadamente?",
+   "start": "2027-01-17T22:59:26.573Z",
+   "task": "https://campusvirtual.nebrija.es/ultra/redirect?redirectType=nautilus&courseId=_101055_1&contentId=_4387479_1"
   },
   {
    "kind": "exam",
@@ -96,6 +168,11 @@
  ],
  "avisos": [
   {
+   "course": "Planificación I",
+   "title": "Bienvenidos a la Asignatura de Planificación I",
+   "date": "2026-11-30T15:19:41.428Z"
+  },
+  {
    "course": "Esquema del conocimiento",
    "title": "Incidencia resuelta: acceso al examen de hoy ESQUEMA DEL CONOCIMIENTO",
    "date": "2026-11-29T16:08:49.829Z"
@@ -104,11 +181,6 @@
    "course": "Esquema del conocimiento",
    "title": "Aclaraciones HORARIO EXAMEN y ACTIVIDAD GRUPAL",
    "date": "2026-11-26T18:34:10.774Z"
-  },
-  {
-   "course": "Centro de Escritura Nebrija",
-   "title": "Rincón de Lectura de diciembre",
-   "date": "2026-11-26T13:48:27.729Z"
   },
   {
    "course": "Inicio del proyecto",
