@@ -1,17 +1,17 @@
 {
  "version": 1,
- "updated": "2026-11-30T16:17:16.698Z",
+ "updated": "2026-12-03T15:40:52.672Z",
  "by": "el delegado",
  "program": "Máster en Dirección y Organización de Proyectos · Octubre 26",
  "message": "",
  "items": [
   {
-   "kind": "opt",
-   "course": "Certificación SCRUM 1",
-   "courseId": "_113843_1",
-   "title": "SCRUM1. Sesion 4",
-   "start": "2026-11-30T17:30:00.000Z",
-   "end": "2026-11-30T20:00:00.000Z"
+   "kind": "class",
+   "course": "Planificación I",
+   "courseId": "_101055_1",
+   "title": "Sesión",
+   "start": "2026-12-03T16:00:00.000Z",
+   "note": "Según un anuncio del profesor"
   },
   {
    "kind": "due",
@@ -38,12 +38,57 @@
    "task": "https://campusvirtual.nebrija.es/ultra/redirect?redirectType=nautilus&courseId=_101048_1&contentId=_4356154_1"
   },
   {
+   "kind": "class",
+   "course": "Planificación I",
+   "courseId": "_101055_1",
+   "title": "Videoconferencia",
+   "start": "2026-12-09T18:00:00.000Z",
+   "end": "2026-12-09T19:30:00.000Z",
+   "note": "Según el calendario del profesor"
+  },
+  {
+   "kind": "class",
+   "course": "Planificación I",
+   "courseId": "_101055_1",
+   "title": "Videoconferencia",
+   "start": "2026-12-10T16:00:00.000Z",
+   "end": "2026-12-10T17:30:00.000Z",
+   "note": "Según el calendario del profesor"
+  },
+  {
+   "kind": "class",
+   "course": "Planificación I",
+   "courseId": "_101055_1",
+   "title": "Videoconferencia",
+   "start": "2026-12-14T16:00:00.000Z",
+   "end": "2026-12-14T17:30:00.000Z",
+   "note": "Según el calendario del profesor"
+  },
+  {
    "kind": "opt",
    "course": "Certificación SCRUM 1",
    "courseId": "_113843_1",
    "title": "SCRUM1. Sesion 6",
    "start": "2026-12-14T17:30:00.000Z",
    "end": "2026-12-15T20:00:00.000Z"
+  },
+  {
+   "kind": "class",
+   "course": "Planificación I",
+   "courseId": "_101055_1",
+   "title": "Sesión",
+   "start": "2026-12-16T16:00:00.000Z",
+   "end": "2026-12-16T17:30:00.000Z",
+   "note": "Según el calendario del profesor"
+  },
+  {
+   "kind": "exam",
+   "course": "Planificación I",
+   "courseId": "_101055_1",
+   "title": "Examen",
+   "start": "2027-01-17T16:00:00.000Z",
+   "end": "2027-01-17T18:00:00.000Z",
+   "note": "Según el calendario del profesor"
   },
   {
    "kind": "due",
@@ -169,6 +214,16 @@
  "avisos": [
   {
    "course": "Planificación I",
+   "title": "Actividades de la asignatura",
+   "date": "2026-12-03T14:13:44.187Z"
+  },
+  {
+   "course": "Planificación I",
+   "title": "1 Sesión Presencial Virtual",
+   "date": "2026-12-03T14:13:09.337Z"
+  },
+  {
+   "course": "Planificación I",
    "title": "Bienvenidos a la Asignatura de Planificación I",
    "date": "2026-11-30T15:19:41.428Z"
   },
@@ -181,31 +236,6 @@
    "course": "Esquema del conocimiento",
    "title": "Aclaraciones HORARIO EXAMEN y ACTIVIDAD GRUPAL",
    "date": "2026-11-26T18:34:10.774Z"
-  },
-  {
-   "course": "Inicio del proyecto",
-   "title": "Material complementario de repaso – Project Management II",
-   "date": "2026-11-24T19:48:45.562Z"
-  },
-  {
-   "course": "Inicio del proyecto",
-   "title": "Material de repaso para el examen – Project Management I",
-   "date": "2026-11-24T19:48:03.370Z"
-  },
-  {
-   "course": "Esquema del conocimiento",
-   "title": "Examen ESQUEMA DEL CONOCIMIENTO",
-   "date": "2026-11-24T13:55:40.630Z"
-  },
-  {
-   "course": "Inicio del proyecto",
-   "title": "Caso práctico 3 — Metodologías Agile, Scrum y gestión de proyectos digitales | Actividad disponible desde el 24 de noviembre",
-   "date": "2026-11-24T11:42:44.606Z"
-  },
-  {
-   "course": "Integración del modelo de gobierno con la práctica de dirección de proyectos",
-   "title": "Encuesta de la Asignatura",
-   "date": "2026-11-23T17:58:10.157Z"
   }
  ]
 }
