@@ -1,18 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-03T15:40:52.672Z",
+ "updated": "2026-12-04T14:22:38.891Z",
  "by": "el delegado",
  "program": "Máster en Dirección y Organización de Proyectos · Octubre 26",
  "message": "",
  "items": [
-  {
-   "kind": "class",
-   "course": "Planificación I",
-   "courseId": "_101055_1",
-   "title": "Sesión",
-   "start": "2026-12-03T16:00:00.000Z",
-   "note": "Según un anuncio del profesor"
-  },
   {
    "kind": "due",
    "course": "Inicio del proyecto",
@@ -213,6 +205,11 @@
  ],
  "avisos": [
   {
+   "course": "Esquema del conocimiento",
+   "title": "Calificaciones Asignatura ESQUEMA DEL CONOCIMIENTO",
+   "date": "2026-12-04T12:19:59.950Z"
+  },
+  {
    "course": "Planificación I",
    "title": "Actividades de la asignatura",
    "date": "2026-12-03T14:13:44.187Z"
@@ -231,11 +228,6 @@
    "course": "Esquema del conocimiento",
    "title": "Incidencia resuelta: acceso al examen de hoy ESQUEMA DEL CONOCIMIENTO",
    "date": "2026-11-29T16:08:49.829Z"
-  },
-  {
-   "course": "Esquema del conocimiento",
-   "title": "Aclaraciones HORARIO EXAMEN y ACTIVIDAD GRUPAL",
-   "date": "2026-11-26T18:34:10.774Z"
   }
  ]
 }
