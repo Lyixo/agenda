@@ -1,18 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-04T14:22:38.891Z",
+ "updated": "2026-12-07T14:09:14.696Z",
  "by": "el delegado",
  "program": "Máster en Dirección y Organización de Proyectos · Octubre 26",
  "message": "",
  "items": [
-  {
-   "kind": "due",
-   "course": "Inicio del proyecto",
-   "courseId": "_101048_1",
-   "title": "Actividad grupal Tutoría 2",
-   "start": "2026-12-04T22:59:00.000Z",
-   "task": "https://campusvirtual.nebrija.es/ultra/redirect?redirectType=nautilus&courseId=_101048_1&contentId=_4356153_1"
-  },
   {
    "kind": "opt",
    "course": "Certificación SCRUM 1",
@@ -20,6 +12,14 @@
    "title": "SCRUM1. Sesion 5",
    "start": "2026-12-07T17:30:00.000Z",
    "end": "2026-12-07T20:00:00.000Z"
+  },
+  {
+   "kind": "class",
+   "course": "Planificación II",
+   "courseId": "_101057_1",
+   "title": "Oct 26. Planificacion II - Sesion 1",
+   "start": "2026-12-08T18:30:00.000Z",
+   "end": "2026-12-08T20:00:00.000Z"
   },
   {
    "kind": "due",
@@ -48,6 +48,31 @@
    "note": "Según el calendario del profesor"
   },
   {
+   "kind": "due",
+   "course": "Planificación II",
+   "courseId": "_101057_1",
+   "title": "AV1. Actividad Voluntaria . Sobre el foro 1",
+   "start": "2026-12-12T22:59:00.000Z",
+   "task": "https://campusvirtual.nebrija.es/ultra/redirect?redirectType=nautilus&courseId=_101057_1&contentId=_4402203_1"
+  },
+  {
+   "kind": "exam",
+   "course": "Integración del modelo de gobierno con la práctica de dirección de proyectos",
+   "courseId": "_101049_1",
+   "title": "Examen",
+   "start": "2026-12-12T23:00:00.000Z",
+   "allDay": true,
+   "note": "Según un anuncio del profesor"
+  },
+  {
+   "kind": "due",
+   "course": "Planificación II",
+   "courseId": "_101057_1",
+   "title": "FORO 1 - El Dilema de la planificación: Evitando la parálisis por el análisis",
+   "start": "2026-12-13T22:59:52.438Z",
+   "task": "https://campusvirtual.nebrija.es/ultra/redirect?redirectType=nautilus&courseId=_101057_1&contentId=_4402162_1"
+  },
+  {
    "kind": "class",
    "course": "Planificación I",
    "courseId": "_101055_1",
@@ -72,6 +97,142 @@
    "start": "2026-12-16T16:00:00.000Z",
    "end": "2026-12-16T17:30:00.000Z",
    "note": "Según el calendario del profesor"
+  },
+  {
+   "kind": "class",
+   "course": "Planificación II",
+   "courseId": "_101057_1",
+   "title": "Oct 26. Planificacion II - Sesion 2",
+   "start": "2026-12-16T19:00:00.000Z",
+   "end": "2026-12-16T20:30:00.000Z"
+  },
+  {
+   "kind": "due",
+   "course": "Planificación II",
+   "courseId": "_101057_1",
+   "title": "Auto evaluación (riesgos)",
+   "start": "2026-12-20T22:59:00.000Z",
+   "task": "https://campusvirtual.nebrija.es/ultra/redirect?redirectType=nautilus&courseId=_101057_1&contentId=_4402188_1"
+  },
+  {
+   "kind": "due",
+   "course": "Planificación II",
+   "courseId": "_101057_1",
+   "title": "Auto evaluación (stakeholder)",
+   "start": "2026-12-20T22:59:00.000Z",
+   "task": "https://campusvirtual.nebrija.es/ultra/redirect?redirectType=nautilus&courseId=_101057_1&contentId=_4402187_1"
+  },
+  {
+   "kind": "due",
+   "course": "Planificación II",
+   "courseId": "_101057_1",
+   "title": "Actividad Individual - INTERESADOS",
+   "start": "2026-12-20T22:59:00.000Z",
+   "task": "https://campusvirtual.nebrija.es/ultra/redirect?redirectType=nautilus&courseId=_101057_1&contentId=_4402194_1"
+  },
+  {
+   "kind": "class",
+   "course": "Planificación II",
+   "courseId": "_101057_1",
+   "title": "Oct 26. Planificacion II - Sesion 3",
+   "start": "2026-12-22T19:00:00.000Z",
+   "end": "2026-12-22T20:30:00.000Z"
+  },
+  {
+   "kind": "class",
+   "course": "Planificación II",
+   "courseId": "_101057_1",
+   "title": "Oct 26. Planificacion II - Sesion 4",
+   "start": "2027-01-05T19:00:00.000Z",
+   "end": "2027-01-05T20:30:00.000Z"
+  },
+  {
+   "kind": "due",
+   "course": "Planificación II",
+   "courseId": "_101057_1",
+   "title": "Actividad Individual - RIESGOS",
+   "start": "2027-01-05T22:59:00.000Z",
+   "task": "https://campusvirtual.nebrija.es/ultra/redirect?redirectType=nautilus&courseId=_101057_1&contentId=_4402195_1"
+  },
+  {
+   "kind": "due",
+   "course": "Planificación II",
+   "courseId": "_101057_1",
+   "title": "AV2. Actividad Voluntaria. Sobre el foro 2",
+   "start": "2027-01-05T22:59:00.000Z",
+   "task": "https://campusvirtual.nebrija.es/ultra/redirect?redirectType=nautilus&courseId=_101057_1&contentId=_4402204_1"
+  },
+  {
+   "kind": "class",
+   "course": "Planificación II",
+   "courseId": "_101057_1",
+   "title": "Oct 26. Planificacion II - Monográfico 1",
+   "start": "2027-01-08T18:30:00.000Z",
+   "end": "2027-01-08T20:00:00.000Z"
+  },
+  {
+   "kind": "due",
+   "course": "Planificación II",
+   "courseId": "_101057_1",
+   "title": "Auto evaluación (comunicaciones)",
+   "start": "2027-01-10T22:59:00.000Z",
+   "task": "https://campusvirtual.nebrija.es/ultra/redirect?redirectType=nautilus&courseId=_101057_1&contentId=_4402190_1"
+  },
+  {
+   "kind": "due",
+   "course": "Planificación II",
+   "courseId": "_101057_1",
+   "title": "Auto evaluación (adquisiciones)",
+   "start": "2027-01-10T22:59:00.000Z",
+   "task": "https://campusvirtual.nebrija.es/ultra/redirect?redirectType=nautilus&courseId=_101057_1&contentId=_4402191_1"
+  },
+  {
+   "kind": "due",
+   "course": "Planificación II",
+   "courseId": "_101057_1",
+   "title": "Auto evaluación (recursos humanos)",
+   "start": "2027-01-10T22:59:00.000Z",
+   "task": "https://campusvirtual.nebrija.es/ultra/redirect?redirectType=nautilus&courseId=_101057_1&contentId=_4402189_1"
+  },
+  {
+   "kind": "due",
+   "course": "Planificación II",
+   "courseId": "_101057_1",
+   "title": "Actividad Individual - RECURSOS/COMUNICACIÓN/ADQUISICIONES",
+   "start": "2027-01-10T22:59:00.000Z",
+   "task": "https://campusvirtual.nebrija.es/ultra/redirect?redirectType=nautilus&courseId=_101057_1&contentId=_4402196_1"
+  },
+  {
+   "kind": "due",
+   "course": "Planificación II",
+   "courseId": "_101057_1",
+   "title": "Actividad Colectiva - Planificando stakeholder",
+   "start": "2027-01-10T22:59:00.000Z",
+   "task": "https://campusvirtual.nebrija.es/ultra/redirect?redirectType=nautilus&courseId=_101057_1&contentId=_4402250_1"
+  },
+  {
+   "kind": "due",
+   "course": "Planificación II",
+   "courseId": "_101057_1",
+   "title": "FORO 1 - El Dilema de la planificación: Evitando la parálisis por el análisis",
+   "start": "2027-01-10T22:59:06.898Z",
+   "task": "https://campusvirtual.nebrija.es/ultra/redirect?redirectType=nautilus&courseId=_101057_1&contentId=_4402162_1"
+  },
+  {
+   "kind": "due",
+   "course": "Planificación II",
+   "courseId": "_101057_1",
+   "title": "FORO 2. Recursos: ¿Quién los planifica de verdad?",
+   "start": "2027-01-10T22:59:58.134Z",
+   "task": "https://campusvirtual.nebrija.es/ultra/redirect?redirectType=nautilus&courseId=_101057_1&contentId=_4402163_1"
+  },
+  {
+   "kind": "class",
+   "course": "Planificación II",
+   "courseId": "_101057_1",
+   "title": "Oct 26. Planificacion II - Monográfico 2",
+   "start": "2027-01-13T18:30:00.000Z",
+   "end": "2027-01-13T20:00:00.000Z"
   },
   {
    "kind": "exam",
@@ -180,6 +341,14 @@
   },
   {
    "kind": "due",
+   "course": "Planificación II",
+   "courseId": "_101057_1",
+   "title": "Actividad Colectiva - Planificando riesgos",
+   "start": "2027-01-17T22:59:00.000Z",
+   "task": "https://campusvirtual.nebrija.es/ultra/redirect?redirectType=nautilus&courseId=_101057_1&contentId=_4402251_1"
+  },
+  {
+   "kind": "due",
    "course": "Planificación I",
    "courseId": "_101055_1",
    "title": "Foro 2: ¿Tiene importancia el cronograma o diagrama de Gantt en la ejecución de un proyecto?",
@@ -195,6 +364,23 @@
    "task": "https://campusvirtual.nebrija.es/ultra/redirect?redirectType=nautilus&courseId=_101055_1&contentId=_4387479_1"
   },
   {
+   "kind": "due",
+   "course": "Planificación II",
+   "courseId": "_101057_1",
+   "title": "FORO 2. Recursos: ¿Quién los planifica de verdad?",
+   "start": "2027-01-17T22:59:33.925Z",
+   "task": "https://campusvirtual.nebrija.es/ultra/redirect?redirectType=nautilus&courseId=_101057_1&contentId=_4402163_1"
+  },
+  {
+   "kind": "exam",
+   "course": "Integración del modelo de gobierno con la práctica de dirección de proyectos",
+   "courseId": "_101049_1",
+   "title": "Examen",
+   "start": "2027-03-07T23:00:00.000Z",
+   "allDay": true,
+   "note": "Según un anuncio del profesor"
+  },
+  {
    "kind": "exam",
    "course": "Esquema del conocimiento",
    "courseId": "_101038_1",
@@ -204,6 +390,31 @@
   }
  ],
  "avisos": [
+  {
+   "course": "Integración del modelo de gobierno con la práctica de dirección de proyectos",
+   "title": "Nota de la Asignatura en Convocatoria Ordinaria",
+   "date": "2026-12-07T12:56:40.722Z"
+  },
+  {
+   "course": "Planificación II",
+   "title": "Calentando motores con Planificación 2",
+   "date": "2026-12-07T00:19:17.525Z"
+  },
+  {
+   "course": "Inicio del proyecto",
+   "title": "Aviso – Finalización del examen y publicación de calificaciones",
+   "date": "2026-12-06T19:20:58.819Z"
+  },
+  {
+   "course": "Inicio del proyecto",
+   "title": "Último aviso – Examen de hoy",
+   "date": "2026-12-06T16:53:49.679Z"
+  },
+  {
+   "course": "Inicio del proyecto",
+   "title": "AVISO IMPORTANTE – Examen de mañana, 6 de diciembre",
+   "date": "2026-12-05T17:32:38.170Z"
+  },
   {
    "course": "Esquema del conocimiento",
    "title": "Calificaciones Asignatura ESQUEMA DEL CONOCIMIENTO",
@@ -223,11 +434,6 @@
    "course": "Planificación I",
    "title": "Bienvenidos a la Asignatura de Planificación I",
    "date": "2026-11-30T15:19:41.428Z"
-  },
-  {
-   "course": "Esquema del conocimiento",
-   "title": "Incidencia resuelta: acceso al examen de hoy ESQUEMA DEL CONOCIMIENTO",
-   "date": "2026-11-29T16:08:49.829Z"
   }
  ]
 }
