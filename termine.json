@@ -1,26 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-07T15:23:44.119Z",
+ "updated": "2026-12-08T19:54:03.679Z",
  "by": "el delegado",
  "program": "Máster en Dirección y Organización de Proyectos · Octubre 26",
  "message": "",
  "items": [
-  {
-   "kind": "opt",
-   "course": "Certificación SCRUM 1",
-   "courseId": "_113843_1",
-   "title": "SCRUM1. Sesion 5",
-   "start": "2026-12-07T17:30:00.000Z",
-   "end": "2026-12-07T20:00:00.000Z"
-  },
-  {
-   "kind": "class",
-   "course": "Planificación II",
-   "courseId": "_101057_1",
-   "title": "Oct 26. Planificacion II - Sesion 1",
-   "start": "2026-12-08T18:30:00.000Z",
-   "end": "2026-12-08T20:00:00.000Z"
-  },
   {
    "kind": "due",
    "course": "Inicio del proyecto",
@@ -63,6 +47,14 @@
    "start": "2026-12-12T23:00:00.000Z",
    "allDay": true,
    "note": "Según un anuncio del profesor"
+  },
+  {
+   "kind": "due",
+   "course": "Inicio del proyecto",
+   "courseId": "_101048_1",
+   "title": "Evaluación Ordinaria - 2025-26_2S_M0060015_INICIO DEL PROYECTO: BUSINESS CASE. GRUPO DE PROCESOS DEL INICIO_T_M0061F1A_13_12_2026",
+   "start": "2026-12-13T18:40:00.000Z",
+   "task": "https://campusvirtual.nebrija.es/ultra/redirect?redirectType=nautilus&courseId=_101048_1&contentId=_4403714_1"
   },
   {
    "kind": "due",
@@ -390,6 +382,11 @@
   }
  ],
  "avisos": [
+  {
+   "course": "Inicio del proyecto",
+   "title": "Aviso importante – Nueva convocatoria",
+   "date": "2026-12-07T18:35:04.159Z"
+  },
   {
    "course": "Integración del modelo de gobierno con la práctica de dirección de proyectos",
    "title": "Nota de la Asignatura en Convocatoria Ordinaria",
